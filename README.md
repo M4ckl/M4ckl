@@ -6,7 +6,7 @@
 
 ### Explore My Work
 
-* **[My Personal Portfolio](https://m4ckl.github.io/mramaniuk/)** — View my resume, tech stack, and personal projects.
+* **[My Personal Portfolio](https://m4ckl.github.io/ramaniuk/)** — View my resume, tech stack, and personal projects.
 * **[Invercaro Studio](https://m4ckl.github.io/invercaro/)** — My indie app studio focused on clean, distraction-free iOS applications.
 
 ---
