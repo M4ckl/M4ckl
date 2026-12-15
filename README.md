@@ -1,48 +1,62 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?align=center&color=%2336BCF7&lines=Hi,+I+am+Mikhail+Ramaniuk;I+am+a+Junior+iOS+Developer;Looking+for+a+role+in+mobile+dev;Welcome+to+my+profile!" alt="Typing SVG" />
-</div>
+# Hi, I'm Mikhail Ramaniuk
 
-<br>
+**iOS developer (Swift, SwiftUI) and Flutter intern, based in Łódź, Poland.**
 
-### Explore My Work
+I design, build and publish my own iPhone apps, and I work on a production Flutter app at MapMaker.
+I'm a Computer Science student at the University of Łódź, graduating in 2028.
 
-* **[My Personal Portfolio](https://m4ckl.github.io/ramaniuk/)** — View my resume, tech stack, and personal projects.
-* **[Invercaro Studio](https://m4ckl.github.io/invercaro/)** — My indie app studio focused on clean, distraction-free iOS applications.
+**Looking for an iOS or mobile internship in summer 2027.**
 
----
+[Portfolio](https://m4ckl.github.io/ramaniuk/) ·
+[LinkedIn](https://www.linkedin.com/in/mikhail-ramaniuk-861428257/) ·
+[Invercaro, my app studio](https://m4ckl.github.io/invercaro/) ·
+[Telegram](https://t.me/invercaro)
 
-### About Me
+## Intent: travel planner for iPhone
 
-* 📱 I am 21 years old and deeply passionate about **iOS Development** and the Apple ecosystem.
-* 🎓 Currently studying at the **University of Lodz**.
-* 🌍 I speak **Russian**, **English**, and **Polish**.
-* 🧠 I love learning new programming languages, exploring their under-the-hood features, and constantly improving my technical skills.
-* 📂 You can find my university labs and personal projects in the repositories below.
+<a href="https://apps.apple.com/pl/app/intent-travel-planner/id6826321131">
+  <img src="assets/intent.jpg" alt="Intent, a travel planner for iPhone: trips list and a world map of visited countries" width="100%">
+</a>
 
----
+**[Available on the App Store](https://apps.apple.com/pl/app/intent-travel-planner/id6826321131)**
 
-### 🛠 Tech Stack & Tools
+Plan trips city by city, with places, notes, tickets and documents in one place. A world map fills in the countries
+you have visited, and you can share trips with friends through iCloud. No account and no tracking.
 
-**Core Skills:**
-`Swift` | `SwiftUI` | `Git` | `Figma` | `Docker` | `Linux` | `macOS`
+`Swift` `SwiftUI` `SwiftData` `CloudKit` `MapKit` `Swift Testing`
 
-**Also familiar with:**
-`HTML/CSS` | `Python` | `Java` | `С++` 
+The source code is private. I'm happy to walk through it in an interview.
 
-<br>
+## Mono: minimalist expense tracker
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=swift,linux,figma,docker,git,html,css,python,java" alt="My Skills" />
-</div>
+<p>
+  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/01_entry.jpg" width="23%" alt="Mono: quick expense entry">
+  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/02_blocks.jpg" width="23%" alt="Mono: spending blocks">
+  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/03_trends.jpg" width="23%" alt="Mono: trends">
+  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/07_widgets.jpg" width="23%" alt="Mono: Home Screen widgets">
+</p>
 
-<br>
+**In App Store review** · **[See the code](https://github.com/M4ckl/Mono)**
 
----
+Log spending in seconds, in several currencies, with trends and Home Screen widgets.
+Data stays on the device, with an optional iCloud backup.
 
-### 📫 Let's Connect
+`Swift` `SwiftUI` `MVVM` `SwiftData` `CloudKit` `WidgetKit` `Swift Testing`
 
-<div align="center">
-  <a href="https://t.me/invercaro"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://www.linkedin.com/in/mikhail-ramaniuk-861428257/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.facebook.com/share/1Fob4LXFn1/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook" /></a>
-</div>
+## More projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [PixelFlow](https://github.com/M4ckl/PixelFlow) | Desktop image editor, a university team project that I led | Flutter, Dart |
+| [UniversityApp](https://github.com/M4ckl/UniversityApp) | Redesign concept for the USOS student app | SwiftUI |
+| [AppleTvApp](https://github.com/M4ckl/AppleTvApp) | Apple TV home screen rebuilt for Android | Kotlin, Jetpack Compose |
+| [BaldaGame](https://github.com/M4ckl/BaldaGame) | Two-player word game with an MVC structure | C++17 |
+| [Invercaro website](https://github.com/M4ckl/invercaro) | Website of my app studio | HTML, CSS, JavaScript |
+
+## Skills
+
+- **iOS:** Swift, SwiftUI, UIKit, SwiftData, CloudKit, WidgetKit, MapKit, Swift Testing, XCTest
+- **Cross-platform:** Flutter, Dart, BLoC/Cubit, Dio, REST APIs, Firebase, Mapbox
+- **Tools:** Git, Xcode, App Store Connect, Figma, Docker, Claude Code
+- **Also:** Kotlin, Java, C++, Python, SQL, JavaScript
+- **Languages:** Russian (native), Polish (B2), English (B2)
