@@ -23,23 +23,23 @@ I'm a Computer Science student at the University of Łódź, graduating in 2028.
 Plan trips city by city, with places, notes, tickets and documents in one place. A world map fills in the countries
 you have visited, and you can share trips with friends through iCloud. No account and no tracking.
 
-`Swift` `SwiftUI` `SwiftData` `CloudKit` `MapKit` `Swift Testing`
+`Swift` `SwiftUI` `SwiftData` `CloudKit` `RealityKit` `Metal` `Swift Testing`
 
 The source code is private. I'm happy to walk through it in an interview.
 
 ## Mono: minimalist expense tracker
 
 <p>
-  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/01_entry.jpg" width="23%" alt="Mono: quick expense entry">
-  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/02_blocks.jpg" width="23%" alt="Mono: spending blocks">
-  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/03_trends.jpg" width="23%" alt="Mono: trends">
-  <img src="https://raw.githubusercontent.com/M4ckl/Mono/HEAD/docs/screenshots/07_widgets.jpg" width="23%" alt="Mono: Home Screen widgets">
+  <img src="assets/mono/01_entry.jpg" width="23%" alt="Mono: quick expense entry">
+  <img src="assets/mono/02_blocks.jpg" width="23%" alt="Mono: spending blocks">
+  <img src="assets/mono/03_trends.jpg" width="23%" alt="Mono: trends">
+  <img src="assets/mono/07_widgets.jpg" width="23%" alt="Mono: Home Screen widgets">
 </p>
 
-**In App Store review** · **[See the code](https://github.com/M4ckl/Mono)**
+**[Available on the App Store](https://apps.apple.com/pl/app/monospend-expense-tracker/id6822778025)**
 
 Log spending in seconds, in several currencies, with trends and Home Screen widgets.
-Data stays on the device, with an optional iCloud backup.
+Data stays on the device, with an optional iCloud backup. The source code is private too.
 
 `Swift` `SwiftUI` `MVVM` `SwiftData` `CloudKit` `WidgetKit` `Swift Testing`
 
@@ -47,6 +47,7 @@ Data stays on the device, with an optional iCloud backup.
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Swift-Tools](https://github.com/M4ckl/Swift-Tools) | My sub-agent and skills for Claude Code that restructure and clean Swift code | Claude Code, Python |
 | [PixelFlow](https://github.com/M4ckl/PixelFlow) | Desktop image editor, a university team project that I led | Flutter, Dart |
 | [UniversityApp](https://github.com/M4ckl/UniversityApp) | Redesign concept for the USOS student app | SwiftUI |
 | [AppleTvApp](https://github.com/M4ckl/AppleTvApp) | Apple TV home screen rebuilt for Android | Kotlin, Jetpack Compose |
@@ -55,8 +56,8 @@ Data stays on the device, with an optional iCloud backup.
 
 ## Skills
 
-- **iOS:** Swift, SwiftUI, UIKit, SwiftData, CloudKit, WidgetKit, MapKit, Swift Testing, XCTest
+- **iOS:** Swift, SwiftUI, UIKit, SwiftData, CloudKit, WidgetKit, RealityKit, Metal, Swift Testing, XCTest
 - **Cross-platform:** Flutter, Dart, BLoC/Cubit, Dio, REST APIs, Firebase, Mapbox
-- **Tools:** Git, Xcode, App Store Connect, Figma, Docker, Claude Code
+- **Tools:** Git, Xcode, App Store Connect, Figma, Docker, Claude Code (custom sub-agents and skills)
 - **Also:** Kotlin, Java, C++, Python, SQL, JavaScript
 - **Languages:** Russian (native), Polish (B2), English (B2)
